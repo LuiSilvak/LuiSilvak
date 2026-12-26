@@ -2,7 +2,7 @@
 
 **Analista de Dados | Python, SQL e Power BI**
 
-Crio painéis, automações e sistemas para o setor público. Hoje desenvolvo para a Escola de Contas do TCE-MA, com Django, FastAPI, Vue.js e PostgreSQL.
+Crio painéis, automações e sistemas para o setor público. Hoje desenvolvo para a Escola Superior de Controle Externo do TCE-MA, com Django, FastAPI, Vue.js e PostgreSQL.
 
 [Portfólio](https://luisilvak.github.io/portfolio_luis-silva/) · [LinkedIn](https://www.linkedin.com/in/luissilvak) · [E-mail](mailto:tec.eng.python@gmail.com) · [Currículo](https://luisilvak.github.io/portfolio_luis-silva/docs/Luis_Silva_Curriculo.pdf) · [Resume](https://luisilvak.github.io/portfolio_luis-silva/docs/Luis_Silva_Resume.pdf)
 
